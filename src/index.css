@@ -1,0 +1,174 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Museo Sans";
+  src: url("./assets/fonts/MuseoSans-100.woff2") format("woff2");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Museo Sans";
+  src: url("./assets/fonts/MuseoSans-300.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Museo Sans";
+  src: url("./assets/fonts/MuseoSans-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Museo Sans";
+  src: url("./assets/fonts/MuseoSans-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Museo Sans";
+  src: url("./assets/fonts/MuseoSans-900.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bebas Neue";
+  src: url("./assets/fonts/BebasNeue-Thin.woff2") format("woff2");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bebas Neue";
+  src: url("./assets/fonts/BebasNeue-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bebas Neue";
+  src: url("./assets/fonts/BebasNeue-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bebas Neue";
+  src: url("./assets/fonts/BebasNeue-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  /* Brand colors */
+  --color-brand-gold: #c5a95e;
+  --color-brand-gold-light: #fee6a8;
+  --color-brand-gold-pale: #fff3d2;
+  --color-brand-black: #111111;
+  --color-brand-black-80: rgba(17, 17, 17, 0.8);
+  --color-brand-black-60: rgba(17, 17, 17, 0.6);
+  --color-brand-white: #ffffff;
+
+  /* Typography */
+  --font-display: "Museo Sans", "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-eyebrow: "Bebas Neue", ui-sans-serif, system-ui, sans-serif;
+
+  /* Motion */
+  --ease-brand: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-display);
+    color: var(--color-brand-black);
+    background-color: var(--color-brand-white);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brand-gold);
+    outline-offset: 3px;
+  }
+}
+
+@layer utilities {
+  .font-eyebrow {
+    font-family: var(--font-eyebrow);
+  }
+
+  /* Gold-foil button: gradient fill, 1px border gradient running the opposite
+     direction. Two background-images layered via border-box/padding-box clip
+     so the border doesn't need an extra wrapper element. */
+  .btn-gradient {
+    border: 1px solid transparent;
+    background-image:
+      linear-gradient(135deg, var(--color-brand-gold-light) 0%, var(--color-brand-gold) 100%),
+      linear-gradient(315deg, var(--color-brand-gold-light) 0%, var(--color-brand-gold) 100%);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+  }
+
+  /* Testimonial card: gradient fill with a 1px gradient border, same
+     border-box/padding-box double-background technique as .btn-gradient. */
+  .card-gradient {
+    border: 1px solid transparent;
+    border-radius: 16px;
+    background-image:
+      linear-gradient(153deg, #2b2b2b 17.71%, #191919 91.75%),
+      linear-gradient(153deg, #414141 17.71%, #000000 91.75%);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+  }
+
+  /* Scroll-reveal primitive: JS toggles [data-visible] on the element */
+  [data-reveal] {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.7s var(--ease-brand), transform 0.7s var(--ease-brand);
+  }
+  [data-reveal][data-visible="true"] {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    [data-reveal] {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  /* Nav link underline slide-in */
+  .nav-link {
+    position: relative;
+  }
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    height: 1px;
+    width: 100%;
+    background-color: var(--color-brand-gold);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s var(--ease-brand);
+  }
+  .nav-link:hover::after,
+  .nav-link:focus-visible::after {
+    transform: scaleX(1);
+  }
+}

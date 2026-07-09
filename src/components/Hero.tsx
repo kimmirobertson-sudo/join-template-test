@@ -1,0 +1,65 @@
+import { hero, officeInfo } from "../data/content";
+import { Button } from "./Button";
+import { Reveal } from "./Reveal";
+import heroPhoto from "../assets/images/hero-team-photo.jpg";
+import heroBgTexture from "../assets/images/hero-bg-texture.jpg";
+import oneLogo from "../assets/images/one-logo.svg";
+
+export function Hero() {
+  return (
+    <section
+      id="top"
+      className="relative overflow-hidden rounded-b-[50px] bg-brand-black py-20 md:py-28"
+    >
+      <img
+        src={heroBgTexture}
+        alt=""
+        aria-hidden="true"
+        className="absolute inset-0 h-full w-full object-cover"
+        loading="eager"
+      />
+
+      <div className="relative mx-auto flex max-w-[1440px] flex-col items-center gap-12 px-6 md:flex-row md:items-center md:gap-10 md:px-10 lg:gap-20 lg:px-16">
+        <Reveal className="flex flex-col items-start gap-6 text-left md:w-1/2" as="div">
+          <p className="font-eyebrow text-sm tracking-[0.08em] text-brand-gold md:text-base">
+            {hero.eyebrow.toUpperCase()}
+          </p>
+
+          <h1 className="flex flex-nowrap items-center gap-3 text-4xl font-black uppercase leading-tight text-white sm:text-5xl sm:gap-4 md:text-6xl xl:text-[80px] xl:leading-[0.9]">
+            <span>{hero.headlineStart}</span>
+            <img src={oneLogo} alt="ONE" className="h-[0.8em] w-auto aspect-[183/63]" />
+          </h1>
+
+          <p className="max-w-xl text-lg font-bold leading-snug text-white sm:text-xl">
+            {hero.subhead}
+          </p>
+
+          <p className="max-w-xl text-base leading-relaxed text-white/75">{hero.body}</p>
+
+          <div className="flex flex-col items-start gap-4 pt-2">
+            <Button href={officeInfo.joinFormUrl}>{hero.cta}</Button>
+            <p className="text-sm text-white/60">
+              {officeInfo.address} &nbsp;·&nbsp;{" "}
+              <a href={officeInfo.phoneHref} className="underline-offset-4 hover:underline">
+                {officeInfo.phone}
+              </a>
+            </p>
+          </div>
+        </Reveal>
+
+        <Reveal delay={150} className="flex w-full justify-center md:w-1/2" as="div">
+          <div className="relative aspect-square w-64 max-w-full sm:w-80 md:w-72 lg:w-[420px]">
+            <img
+              src={heroPhoto}
+              alt="The Realty ONE Group Insight team celebrating together"
+              className="h-full w-full rounded-full border-4 border-brand-gold object-cover shadow-[0px_12px_36px_0px_rgba(0,0,0,0.75)]"
+              width={420}
+              height={420}
+              loading="eager"
+            />
+          </div>
+        </Reveal>
+      </div>
+    </section>
+  );
+}

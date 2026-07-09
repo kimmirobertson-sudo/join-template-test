@@ -23,7 +23,7 @@ export function LocalLeadership() {
           <Reveal delay={150} as="div" className="flex max-w-2xl flex-col gap-4">
             <div>
               <h3 className="text-2xl font-black text-brand-black">{leadership.name}</h3>
-              <p className="font-eyebrow text-sm tracking-wide text-brand-gold">{leadership.title}</p>
+              <p className="font-eyebrow text-base tracking-wide text-brand-gold">{leadership.title}</p>
             </div>
 
             <p className="text-lg font-bold leading-snug text-brand-black/85">

@@ -21,7 +21,7 @@ export function Hero() {
 
       <div className="relative mx-auto flex max-w-[1440px] flex-col items-center gap-12 px-6 md:flex-row md:items-center md:gap-10 md:px-10 lg:gap-20 lg:px-16">
         <Reveal className="flex flex-col items-start gap-6 text-left md:w-1/2" as="div">
-          <p className="font-eyebrow text-sm tracking-[0.08em] text-brand-gold md:text-base">
+          <p className="font-eyebrow text-base tracking-[0.08em] text-brand-gold md:text-lg">
             {hero.eyebrow.toUpperCase()}
           </p>
 

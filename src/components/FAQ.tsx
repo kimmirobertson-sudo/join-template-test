@@ -9,7 +9,7 @@ export function FAQ() {
     <section id="faq" className="bg-white pt-10 pb-20 md:pt-14 md:pb-28">
       <div className="mx-auto max-w-4xl px-6 md:px-10 lg:px-16">
         <Reveal as="div" className="mx-auto max-w-2xl text-center">
-          <p className="font-eyebrow text-sm tracking-[0.08em] text-brand-gold md:text-base">
+          <p className="font-eyebrow text-base tracking-[0.08em] text-brand-gold md:text-lg">
             {faq.eyebrow.toUpperCase()}
           </p>
           <h2 className="mt-3 text-3xl font-black leading-tight text-brand-black sm:text-4xl md:text-5xl">

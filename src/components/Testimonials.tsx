@@ -21,7 +21,7 @@ export function Testimonials() {
 
       <div className="relative mx-auto max-w-[1440px] px-6 md:px-10 lg:px-16">
         <Reveal as="div" className="mx-auto max-w-2xl text-center">
-          <p className="font-eyebrow text-sm tracking-[0.08em] text-brand-gold md:text-base">
+          <p className="font-eyebrow text-base tracking-[0.08em] text-brand-gold md:text-lg">
             {testimonials.eyebrow.toUpperCase()}
           </p>
           <h2 className="mt-3 text-3xl font-black leading-tight text-white sm:text-4xl md:text-5xl">

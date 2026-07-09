@@ -17,7 +17,7 @@ export function LocalMarketAdvantage() {
       <div className="relative mx-auto max-w-[1440px] px-6 md:px-10 lg:px-16">
         <div className="flex flex-col gap-12 md:flex-row md:items-start md:gap-10 lg:gap-16">
           <Reveal as="div" className="flex flex-col gap-7 md:w-3/5">
-            <p className="font-eyebrow text-sm tracking-[0.08em] text-brand-black md:text-base">
+            <p className="font-eyebrow text-base tracking-[0.08em] text-brand-black md:text-lg">
               {localMarket.eyebrow.toUpperCase()}
             </p>
             <h2 className="max-w-xl text-3xl font-black leading-tight text-brand-black sm:text-4xl md:text-5xl">
@@ -43,7 +43,7 @@ export function LocalMarketAdvantage() {
             </p>
 
             <div className="flex flex-col gap-3">
-              <p className="font-eyebrow text-sm tracking-[0.08em] text-brand-black/70 md:text-base">SERVING</p>
+              <p className="font-eyebrow text-base tracking-[0.08em] text-brand-black/70 md:text-lg">SERVING</p>
               <div className="flex flex-wrap gap-2.5">
                 {localMarket.serviceAreas.map((area) => (
                   <span

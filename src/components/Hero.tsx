@@ -25,9 +25,9 @@ export function Hero() {
             {hero.eyebrow.toUpperCase()}
           </p>
 
-          <h1 className="flex flex-nowrap items-center gap-3 text-4xl font-black uppercase leading-tight text-white sm:text-5xl sm:gap-4 md:text-6xl xl:text-[80px] xl:leading-[0.9]">
-            <span>{hero.headlineStart}</span>
-            <img src={oneLogo} alt="ONE" className="h-[0.8em] w-auto aspect-[183/63]" />
+          <h1 className="flex flex-nowrap items-center gap-3 text-3xl font-black uppercase leading-tight text-white sm:text-4xl sm:gap-4 lg:text-5xl xl:text-6xl">
+            <span className="shrink-0 whitespace-nowrap">{hero.headlineStart}</span>
+            <img src={oneLogo} alt="ONE" className="h-[0.8em] w-auto shrink-0 aspect-[183/63]" />
           </h1>
 
           <p className="max-w-xl text-lg font-bold leading-snug text-white sm:text-xl">

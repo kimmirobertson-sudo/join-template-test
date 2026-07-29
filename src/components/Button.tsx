@@ -15,6 +15,8 @@ export function Button({ children, className = "", variant = "primary", ...props
 
   return (
     <a
+      target="_blank"
+      rel="noopener noreferrer"
       {...props}
       className={`${variantClass} inline-flex w-full items-center justify-center rounded-[11px] px-5 py-3 shadow-md transition-all duration-200 ease-brand hover:-translate-y-0.5 hover:scale-105 hover:shadow-[0_8px_24px_rgba(197,169,94,0.45)] active:scale-95 active:translate-y-0 md:w-fit ${className}`}
     >

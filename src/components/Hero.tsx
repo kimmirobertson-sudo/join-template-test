@@ -34,16 +34,18 @@ export function Hero() {
             {hero.subhead}
           </p>
 
-          <p className="max-w-xl text-base leading-relaxed text-white/75">{hero.body}</p>
+          <p className="max-w-xl text-base leading-relaxed text-white/75">
+            {hero.bodyIntro.map((segment, index) => (
+              <span key={index} className={segment.emphasis ? "font-black" : undefined}>
+                {segment.text}
+              </span>
+            ))}
+          </p>
+
+          <p className="max-w-xl text-base font-black italic leading-relaxed text-white/75">{hero.bodyClosing}</p>
 
           <div className="flex flex-col items-start gap-4 pt-2">
             <Button href={officeInfo.joinFormUrl}>{hero.cta}</Button>
-            <p className="text-sm text-white/60">
-              {officeInfo.address} &nbsp;·&nbsp;{" "}
-              <a href={officeInfo.phoneHref} className="underline-offset-4 hover:underline">
-                {officeInfo.phone}
-              </a>
-            </p>
           </div>
         </Reveal>
 

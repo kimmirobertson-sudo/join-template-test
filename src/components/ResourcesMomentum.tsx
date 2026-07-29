@@ -32,7 +32,7 @@ export function ResourcesMomentum() {
               />
               <h3 className="text-2xl font-black leading-snug text-brand-black">{card.title}</h3>
               <p className="text-[15px] leading-relaxed text-brand-black/75">{card.body}</p>
-              <Button href="#" className="mt-auto self-start">
+              <Button href={card.href} className="mt-auto self-start">
                 {card.cta}
               </Button>
             </Reveal>

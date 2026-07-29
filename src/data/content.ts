@@ -1,3 +1,8 @@
+export interface TextSegment {
+  text: string;
+  emphasis?: boolean;
+}
+
 export const officeInfo = {
   name: "Realty ONE Group Insight",
   address: "280 Barton Street, Stoney Creek, ON L8E 2K6",
@@ -11,7 +16,20 @@ export const hero = {
   headlineStart: "Join the",
   subhead:
     "Opening doors every day across Stoney Creek and the Greater Toronto Area. ONE home, ONE dream, ONE life at a time.",
-  body: "Realty ONE Group was created by an agent, for an agent. That’s why we offer 100% of your commission with the support of a full-fledged brokerage and some of the best business coaching, technology, marketing and branding that the industry has ever seen. Why shouldn’t you have it all?",
+  bodyIntro: [
+    { text: "Realty " },
+    { text: "ONE", emphasis: true },
+    {
+      text: " Group was built by an agent, for agents who demand more freedom and real growth. Experience an empowering ",
+    },
+    { text: "COOLTURE", emphasis: true },
+    { text: ", world-class coaching through ONE.U, and cutting-edge technology designed to " },
+    { text: "elevate your business", emphasis: true },
+    {
+      text: "—all while keeping 100% of your hard-earned commission. You get all of this... and you keep more of what you earn.",
+    },
+  ] as TextSegment[],
+  bodyClosing: "Why shouldn’t you have it all?",
   cta: "Join Now",
 };
 
@@ -40,19 +58,33 @@ export const whyJoin = {
   ],
 };
 
-export const localMarket = {
-  eyebrow: "Our Local Advantage",
-  heading: "Why Stoney Creek & the Greater Toronto Area?",
-  stats: [
-    { value: "3K+", label: "Local Homes Sold in 2025" },
-    { value: "45+", label: "Professionals & Growing" },
+export const doTheMath = {
+  eyebrow: "Do the Math",
+  heading: "Are You Ready to Keep More of What You Earn?",
+  description: [
+    {
+      text: "We’re talking about the difference between living the life you have and living the life of your dreams. ",
+    },
+    { text: "What more could you do with that money?", emphasis: true },
+  ] as TextSegment[],
+  cards: [
+    {
+      image: "math-reinvest.jpg",
+      title: [{ text: "Reinvest", emphasis: true }, { text: " in Your Business" }] as TextSegment[],
+      body: "With our commission model, you're in the driver's seat. Use the extra income to market your listings, upgrade your tools, or attend that industry conference you've been eyeing. The choice is yours.",
+    },
+    {
+      image: "math-balance.jpg",
+      title: [{ text: "Achieve", emphasis: true }, { text: " Work/Life Balance" }] as TextSegment[],
+      body: "Financial stability isn't just about earning more; it's about having the freedom to live life on your terms. With more commission in your pocket, you can finally strike the balance between work and personal life.",
+    },
+    {
+      image: "math-winwin.jpg",
+      title: [{ text: "A " }, { text: "Win-Win", emphasis: true }, { text: " Business Model" }] as TextSegment[],
+      body: "Our approach is designed to benefit everyONE in the ONE Family. By keeping more of what you earn, you not only grow your individual business but also contribute to a thriving community of like-minded professionals.",
+    },
   ],
-  description:
-    "Stoney Creek sits at the doorstep of the Greater Toronto Area, where new subdivisions along the Niagara Escarpment meet a housing market that hasn’t slowed down in years. Our real estate professionals work across Hamilton, Burlington, and the Niagara Region, guiding everyone from first-time buyers to growing families upsizing near Lake Ontario. We know the school boundaries, the commuter rail schedule into downtown Toronto, and which streets flood every spring. That local knowledge, paired with Realty ONE Group’s global brand and technology, is what lets our team close more deals with less guesswork and more confidence.",
-  serviceAreas: ["Stoney Creek", "Hamilton", "Burlington", "Niagara Region", "Greater Toronto Area"],
-  awards: "Named a Top 3 Fastest-Growing Office in the Greater Toronto Area",
-  awardsSource: "— Hamilton Business Times, 2025",
-  image: "market-photo.jpg",
+  cta: "Crunch the Numbers",
 };
 
 export const leadership = {
@@ -123,12 +155,14 @@ export const resources = {
       title: "Business Planning Guide",
       body: "To achieve the success you deserve, it’s crucial to have a well-defined roadmap guiding your business forward. This guide will help you set clear, actionable goals that align with your vision.",
       cta: "Get the Guide",
+      href: "https://www.realtyonegroup.com/business-plan/2026",
     },
     {
       image: "resource-university.jpg",
       title: "It’s What They’re All Talking About",
       body: "Get an UNlimited 30-Day Pass to ONE University Today! Explore our catalog of 3,000+ proprietary courses to help grow your business and increase your knowledge!",
       cta: "Get Your 30-Day Trial",
+      href: "https://www.realtyonegroup.com/30-day-lms-trial",
     },
   ],
 };

@@ -1,6 +1,6 @@
 import { Hero } from "./components/Hero";
 import { WhyJoinTheOne } from "./components/WhyJoinTheOne";
-import { LocalMarketAdvantage } from "./components/LocalMarketAdvantage";
+import { DoTheMath } from "./components/DoTheMath";
 import { LocalLeadership } from "./components/LocalLeadership";
 import { Testimonials } from "./components/Testimonials";
 import { ResourcesMomentum } from "./components/ResourcesMomentum";
@@ -12,7 +12,7 @@ function App() {
     <main>
       <Hero />
       <WhyJoinTheOne />
-      <LocalMarketAdvantage />
+      <DoTheMath />
       <LocalLeadership />
       <Testimonials />
       <ResourcesMomentum />

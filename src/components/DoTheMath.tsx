@@ -48,6 +48,7 @@ export function DoTheMath() {
               <img
                 src={resolveImage(card.image)}
                 alt=""
+                style={card.imagePosition ? { objectPosition: card.imagePosition } : undefined}
                 className="aspect-[16/9] w-full shrink-0 rounded-[30px] object-cover shadow-[0px_3px_4px_0px_rgba(164,135,57,0.41)] md:w-[356px]"
                 loading="lazy"
               />

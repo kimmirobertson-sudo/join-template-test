@@ -70,11 +70,13 @@ export const doTheMath = {
   cards: [
     {
       image: "math-reinvest.jpg",
+      imagePosition: "center 85%",
       title: [{ text: "Reinvest", emphasis: true }, { text: " in Your Business" }] as TextSegment[],
       body: "With our commission model, you're in the driver's seat. Use the extra income to market your listings, upgrade your tools, or attend that industry conference you've been eyeing. The choice is yours.",
     },
     {
       image: "math-balance.jpg",
+      imagePosition: "center 15%",
       title: [{ text: "Achieve", emphasis: true }, { text: " Work/Life Balance" }] as TextSegment[],
       body: "Financial stability isn't just about earning more; it's about having the freedom to live life on your terms. With more commission in your pocket, you can finally strike the balance between work and personal life.",
     },
